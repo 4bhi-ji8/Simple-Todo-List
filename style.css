@@ -1,0 +1,8 @@
+.completed {
+    text-decoration: line-through;
+    text-decoration-color: rgb(147, 81, 81);
+    color: #524d4daa;
+}
+.container {
+    background-color: black !important;
+}
